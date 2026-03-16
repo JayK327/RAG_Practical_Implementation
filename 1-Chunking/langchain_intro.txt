@@ -1,0 +1,9 @@
+LangChain is a framework for building applications with LLMs.
+The Eiffel Tower is located in Paris.
+You can combine chains, agents, memory, and retrievers to create complex workflows.
+Baking bread requires patience and precise measurements.
+LangChain integrates with tools like OpenAI, Pinecone, and HuggingFace.
+France is a popular tourist destination.
+Fresh herbs like basil and thyme enhance the flavor of dishes.
+Spaghetti carbonara is a classic Italian pasta dish.
+Many travelers visit the Louvre and Notre-Dame Cathedral.
